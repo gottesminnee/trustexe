@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#ffffff">
+  <title>trustexe account</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="paper-grain" aria-hidden="true"></div>
+  <main class="app-shell account-shell">
+    <header class="topbar app-topbar">
+      <a class="brand" href="/">trustexe[*]</a>
+      <span class="topbar-caption">ЛИЧНЫЙ КАБИНЕТ</span>
+      <div class="profile-mini">
+        <img id="accountTopAvatar" alt="Фото профиля">
+        <span id="accountTopName"></span>
+        <button id="accountLogout" class="logout" type="button">Выйти</button>
+      </div>
+    </header>
+    <div class="account-content">
+      <a class="account-back" href="/">← Вернуться к проверке</a>
+      <section class="account-intro">
+        <p class="eyebrow"><span class="eyebrow-dot"></span> ЛИЧНЫЕ ДАННЫЕ</p>
+        <h1>your <em>account</em></h1>
+        <p>Управляйте информацией профиля и настройками безопасности</p>
+      </section>
+      <section class="account-section">
+        <div class="section-heading">
+          <div><p class="eyebrow">01 / ПРОФИЛЬ</p><h2>Личные <em>данные</em></h2></div>
+          <span class="section-index">01</span>
+        </div>
+        <form id="accountProfileForm" class="register-card profile-card">
+          <div class="avatar-row">
+            <label class="avatar-upload" for="accountAvatarInput">
+              <img id="accountAvatarPreview" alt="Фото профиля" hidden>
+              <span id="accountAvatarPlaceholder">+</span>
+            </label>
+            <div class="avatar-info">
+              <b>ФОТО ПРОФИЛЯ</b>
+              <label class="upload-link" for="accountAvatarInput">Изменить фото</label>
+              <input id="accountAvatarInput" type="file" accept="image/png,image/jpeg,image/webp" hidden>
+            </div>
+          </div>
+          <div class="field-grid">
+            <label class="field"><span>Имя</span><input name="firstName" required autocomplete="given-name"></label>
+            <label class="field"><span>Фамилия</span><input name="lastName" required autocomplete="family-name"></label>
+            <label class="field full"><span>Электронная почта</span><input name="email" type="email" disabled></label>
+          </div>
+          <p id="accountProfileMessage" class="account-message" role="status"></p>
+          <button class="submit-button" type="submit"><span>Сохранить изменения</span><b>↗</b></button>
+        </form>
+      </section>
+      <section class="account-section">
+        <div class="section-heading">
+          <div><p class="eyebrow">02 / БЕЗОПАСНОСТЬ</p><h2>Сменить <em>пароль</em></h2></div>
+          <span class="section-index">02</span>
+        </div>
+        <form id="accountPasswordForm" class="register-card profile-card">
+          <div class="field-grid">
+            <label class="field full"><span>Текущий пароль</span><input name="currentPassword" type="password" autocomplete="current-password" required></label>
+            <label class="field"><span>Новый пароль</span><input name="newPassword" type="password" autocomplete="new-password" minlength="8" required></label>
+            <label class="field"><span>Повторите новый пароль</span><input name="confirmPassword" type="password" autocomplete="new-password" minlength="8" required></label>
+          </div>
+          <p id="accountPasswordMessage" class="account-message" role="status"></p>
+          <button class="submit-button" type="submit"><span>Обновить пароль</span><b>↗</b></button>
+        </form>
+      </section>
+      <section class="account-section account-danger-section">
+        <div class="section-heading">
+          <div><p class="eyebrow">03 / УПРАВЛЕНИЕ ДАННЫМИ</p><h2>Удалить <em>аккаунт</em></h2></div>
+          <span class="section-index">03</span>
+        </div>
+        <form id="accountDeleteForm" class="register-card profile-card">
+          <p>Удаление аккаунта необратимо. Профиль, история проверок и сохранённые данные будут удалены.</p>
+          <label class="field"><span>Введите текущий пароль для подтверждения</span><input name="password" type="password" autocomplete="current-password" required></label>
+          <p id="accountDeleteMessage" class="account-message" role="status"></p>
+          <button class="submit-button account-delete-button" type="submit"><span>Удалить аккаунт навсегда</span><b>×</b></button>
+        </form>
+      </section>
+      <footer class="site-footer app-footer">
+        <a class="brand" href="/">trustexe<span>®</span></a>
+        <span>Проверяйте информацию. Не передавайте коды и пароли</span>
+        <span>TRUSTEXE</span>
+      </footer>
+    </div>
+  </main>
+  <script src="/account.js"></script>
+</body>
+</html>

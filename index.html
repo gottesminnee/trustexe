@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#f6f4f1" />
+  <meta name="description" content="TRUSTEXE помогает замечать признаки мошенничества в объявлениях и переписках до того, как вы отправите деньги или личные данные." />
+  <title>trustexe</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <div class="paper-grain" aria-hidden="true"></div>
+  <main id="authView" class="auth-shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="TRUSTEXE — главная">trustexe[*]</a>
+      <span class="topbar-caption">ur sequrity</span>
+      <a class="topbar-link" href="#registerForm">Создать аккаунт</a>
+    </header>
+
+    <section class="intro-grid">
+      <div class="intro-copy">
+        <p class="eyebrow"><span class="eyebrow-dot"></span> ЛИЧНЫЙ ИНСТРУМЕНТ ПРОВЕРКИ</p>
+        <h1>first<br><em>check</em><br>then trust</h1>
+        <p class="intro-lead">trustexe помогает заметить тревожные признаки в объявлениях и переписках до оплаты, перехода по ссылке или передачи личных данных</p>
+        <div class="intro-points">
+          <span><b>*</b> Вставьте текст</span>
+          <span><b>*</b> Получите анализ</span>
+          <span><b>*</b> Решайте осознанно</span>
+        </div>
+      </div>
+      <div class="intro-art"> [*]
+      </div>
+    </section>
+
+    <section class="auth-section" id="registerFormSection">
+      <div class="auth-explainer">
+        <p class="eyebrow">ВАШ ПРОФИЛЬ</p>
+        <h2>будьте уверены в своей безопасности</h2>
+        <p>создайте аккаунт, чтобы пользоваться проверкой и возвращаться к результатам анализа</p>
+       </div>
+      <div class="register-card" id="authCard">
+      <div class="auth-tabs"><button type="button" class="auth-tab active" id="showRegister">Регистрация</button><button type="button" class="auth-tab" id="showLogin">Войти</button></div>
+      <form id="registerForm" novalidate>
+        <div class="form-head"><div><p class="eyebrow">РЕГИСТРАЦИЯ</p><h2>Создать аккаунт</h2></div></div>
+        <div class="avatar-row">
+          <label class="avatar-upload" for="avatarInput"><img id="avatarPreview" alt="Предпросмотр аватара" hidden><span id="avatarPlaceholder">+</span></label>
+          <div class="avatar-info"><b>ФОТО ПРОФИЛЯ</b><input id="avatarInput" type="file" accept="image/png,image/jpeg,image/webp" hidden></div>
+        </div>
+        <div class="field-grid">
+          <label class="field"><span>Имя <i>*</i></span><input name="firstName" autocomplete="given-name" placeholder="имя" required></label>
+          <label class="field"><span>Фамилия <i>*</i></span><input name="lastName" autocomplete="family-name" placeholder="фамилия" required></label>
+          <label class="field full"><span>Электронная почта <i>*</i></span><input name="email" type="email" autocomplete="email" placeholder="name@example.com" required></label>
+          <label class="field"><span>Пароль <i>*</i></span><input name="password" type="password" autocomplete="new-password" placeholder="минимум 8 символов" required minlength="8"></label>
+          <label class="field"><span>Повторите пароль <i>*</i></span><input name="confirmPassword" type="password" autocomplete="new-password" placeholder="еще раз пароль" required minlength="8"></label>
+        </div>
+        <label class="consent"><input type="checkbox" id="consent" required><span>Я принимаю условия использования и политику конфиденциальности</span></label>
+        <p id="registerError" class="error-message" role="alert"></p>
+        <button class="submit-button" type="submit"><span>Создать аккаунт</span><b>↗</b></button>
+      </form>
+      <form id="loginForm" novalidate hidden>
+        <div class="form-head"><div><p class="eyebrow">С ВОЗВРАЩЕНИЕМ</p><h2>Войти в аккаунт</h2></div></div>
+        <div class="field-grid">
+          <label class="field full"><span>Электронная почта</span><input name="email" type="email" autocomplete="email" required></label>
+          <label class="field full"><span>Пароль</span><input name="password" type="password" autocomplete="current-password" required></label>
+        </div>
+        <p id="loginError" class="error-message" role="alert"></p>
+        <button class="submit-button" type="submit"><span>Войти</span><b>↗</b></button>
+      </form>
+      </div>
+    </section>
+    <footer class="site-footer"><a class="brand" href="#">trustexe<span>®</span></a>TRUSTEXE</footer>
+  </main>
+
+  <main id="appView" class="app-shell" hidden>
+    <header class="topbar app-topbar">
+      <a class="brand" href="#">trustexe[*]</a>
+      <span class="topbar-caption">ЛИЧНЫЙ КАБИНЕТ</span>
+      <div class="profile-mini"><img id="topAvatar" alt=""><span id="topName"></span><a id="profileBtn" class="logout" href="/account.html">Профиль</a><button id="logoutBtn" class="logout">Выйти</button></div>
+    </header>
+    <div class="app-layout">
+      <aside class="sidebar">
+        <p class="eyebrow">РАЗДЕЛЫ</p>
+        <a class="nav-link active" href="#analyzer"><span>01</span> Проверка текста</a>
+        <a class="nav-link" href="#how"><span>02</span> Как это работает</a>
+        <a class="nav-link" href="#history"><span>03</span> История проверок</a>
+        <a class="nav-link" href="/account.html"><span>04</span> Профиль</a>
+        <div class="sidebar-note"><span class="sidebar-flower">✳</span><b>анализ перед действием - хорошая защита</b><p>не сообщайте никому коды из SMS, пароли и данные карты</p></div>
+      </aside>
+      <section class="workspace">
+        <section class="dashboard-hero" id="analyzer">
+          <div><p class="eyebrow"><span class="eyebrow-dot"></span> ИНСТРУМЕНТ ПРОВЕРКИ</p><h1>any doubts?<br><em>we'll figure it out</em></h1><p class="dashboard-lead">Вставьте объявление или сообщение, trustexe найдёт потенциальные признаки риска и объяснит, на что обратить внимание</p></div>
+          <div class="hero-illustration">[*]</div>
+        </section>
+        <section class="scan-panel">
+          <div class="panel-heading"><div><p class="eyebrow">шаг 1 * анализ</p><h2>что хотите проверить?</h2></div><span class="panel-number">01</span></div>
+          <p class="scan-hint">Скопируйте сюда текст объявления, сообщение продавца или фрагмент переписки. Ссылки не открываются, анализируется только текст</p>
+          <textarea id="scanText" maxlength="5000" placeholder="Вставьте текст сообщения или объявления…&#10;&#10;Например: «для бронирования переведите предоплату по ссылке, предложение действует только 10 минут»"></textarea>
+          <div class="scan-controls"><span id="charCount">0 / 5 000</span><button id="analyzeBtn" class="analyze-button">Проверить текст <b>↗</b></button></div>
+          <div id="analysisResult" class="analysis-result" hidden><div class="result-top"><span class="eyebrow">РЕЗУЛЬТАТ АНАЛИЗА</span><span id="riskTag" class="risk-tag">НАЙДЕНЫ ПРИЗНАКИ</span></div><div class="result-score"><strong id="riskScore">—</strong><span>ИНДЕКС<br>ВНИМАНИЯ</span><p id="riskSummary"></p></div><div id="riskList" class="risk-list"></div><p class="disclaimer">Результат основан на поиске текстовых маркеров и не доказывает мошенничество. Отсутствие найденных признаков также не гарантирует безопасность.</p></div>
+        </section>
+        <section class="how-section" id="how"><div class="section-heading"><div><p class="eyebrow">ПРОСТОЙ ПРОЦЕСС</p><h2>Три шага до <em>решения</em></h2></div><span class="section-index">02</span></div><div class="steps"><article><span>01</span><h3>Добавьте текст</h3><p>Вставьте объявление или переписку. Не нужно переходить по ссылкам.</p></article><article><span>02</span><h3>Изучите сигналы</h3><p>Увидите подозрительные формулировки и объяснение каждого маркера</p></article><article><span>03</span><h3>Проверьте детали</h3><p>Используйте результат как подсказку и самостоятельно проверьте продавца.</p></article></div></section>
+        <section class="history-section" id="history"><div class="section-heading"><div><p class="eyebrow">ВАША АКТИВНОСТЬ</p><h2>Последние <em>проверки</em></h2></div><span class="section-index">03</span></div><div id="historyList" class="history-empty">Здесь появятся результаты ваших последних проверок.</div></section>
+        <footer class="site-footer app-footer"><a class="brand" href="#">trustexe<span>®</span></a><span>Проверяйте информацию. Не передавайте коды и пароли</span><span> TRUSTEXE</footer>
+      </section>
+    </div>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>
