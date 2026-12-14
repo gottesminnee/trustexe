@@ -28,7 +28,7 @@ trustexe анализирует текстовые сообщения на на�
 1. склонируйте репозиторий и перейдите в каталог проекта:
 
    ```bash
-   git clone <URL-РЕПОЗИТОРИЯ>
+   git clone <https://github.com/gottesminnee/trustexe>
    cd TRUSTEXE
    ```
 
